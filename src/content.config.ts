@@ -27,6 +27,16 @@ export const collections = {
             description: z.string(),
         }),
     }),
+    examsDan: defineCollection({
+        loader: glob({
+            pattern: "**/*.md",
+            base: "src/content/exams-dan",
+        }),
+        schema: z.object({
+            title: z.string(),
+            description: z.string(),
+        }),
+    }),
     guestbook: defineCollection({
         loader: file("src/content/lists/guestbook.json"),
         schema: z.object({

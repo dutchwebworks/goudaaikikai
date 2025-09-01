@@ -1,0 +1,16 @@
+---
+import { getCollection } from "astro:content";
+const examsDanCollection = (await getCollection("examsDan")).sort((a, b) => b.id.localeCompare(a.id));
+---
+
+<ul>
+    {
+        examsDanCollection.map(({ id, data: { title } }) => (
+            <>
+                <li>
+                    <a href={"/exameneisen/" + id}>{title}</a>
+                </li>
+            </>
+        ))
+    }
+</ul>
