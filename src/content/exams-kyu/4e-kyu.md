@@ -1,8 +1,8 @@
 ---
-title: 5e kyu
-description: Examen eisen voor de 5e kyu
+title: 4e kyu
+description: Examen eisen voor de 4e kyu
 ---
 
-## 5e kyu
+# 4e kyu
 
-Hier volgen de Aikikai exameneisen voor de 5e kyu
+Hier volgen de Aikikai exameneisen voor de 4e kyu
