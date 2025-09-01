@@ -48,6 +48,10 @@ video {
 	height: auto;
 }
 
+table {
+	width: 100%;
+}
+
 /* Old banner at the top
 ==================================== */
 
@@ -131,6 +135,10 @@ video {
 	position: relative;
 	top: 38px;
 	left: 0px;
+
+	img {
+		border-radius: 8px;
+	}
 }
 
 .headercaroussel ul {
@@ -655,7 +663,7 @@ div#googleMaps {
 	margin-block-start: 20px;
 	width: 100%;
 	height: auto;
-	aspect-ratio: 16/9;	
+	aspect-ratio: 16/9;
 }
 
 /*  Media query related
