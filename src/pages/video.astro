@@ -4,8 +4,6 @@ import YouTubeVideos from "@/components/YouTubeVideos.astro";
 ---
 
 <Layout title="Video">
-    <script src="/js/hijack-youtube-links.js" slot="head-end" defer></script>
-
     <h2>Video's</h2>
 
     <h3>Wilko Lok (<a href="https://www.hikari.nl/" target="_blank">Hikari</a>) bij een gast les begin februari 2011 in onze dojo te Gouda</h3>
@@ -27,6 +25,9 @@ import YouTubeVideos from "@/components/YouTubeVideos.astro";
     </video>
 
     <p><em>Filmpje opgenomen door Hans Mertens.</em></p>
-</Layout>
 
-<style></style>
+    <script>
+        import { initYouTubePlayer } from "@/scripts/hijack-youtube-links";
+        document.addEventListener("DOMContentLoaded", initYouTubePlayer);
+    </script>
+</Layout>
